@@ -11,7 +11,7 @@ cask "keepalive-app" do
     skip "Auto-generated on release."
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "KeepAlive.app"
 
