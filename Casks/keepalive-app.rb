@@ -1,6 +1,6 @@
 cask "keepalive-app" do
-  version "2.1.1"
-  sha256 "81e1bdb4e2967e99d290d0001260a3e27731b2d7c65d654425218fe464139231"
+  version "2.1.2"
+  sha256 "8583cb4a6a8b90e1370c322743959b188541289cafff4ccf8256ace6b0e382e6"
 
   url "https://github.com/stigoleg/keep-alive/releases/download/v#{version}/KeepAlive_#{version}_darwin_universal.zip"
   name "KeepAlive"
