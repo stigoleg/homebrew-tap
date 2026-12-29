@@ -6,8 +6,8 @@
 # `sha256` (requires the TAP_GITHUB_TOKEN secret; see
 # .github/workflows/cask.yml). Edit stanzas and caveats here, not in the tap.
 cask "claude-profile-switcher" do
-  version "2.3.1"
-  sha256 "1392bfd15fc3d93c6966e0fb422eaae8c0813428efc13f440d97889ce2562ea9"
+  version "2.3.2"
+  sha256 "01343286d646cbd6f698adc67f6c4269bac83ec4e182eb7dcf321f77c5743861"
 
   url "https://github.com/stigoleg/claude-account-switch/releases/download/v#{version}/ClaudeProfileSwitcher-#{version}.zip"
   name "Claude Profile Switcher"
